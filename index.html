@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#B10B2D">
+  <meta name="description" content="Pick your favorite job in six classroom engineering scenarios and discover a field to explore.">
+  <title>Which Engineering Field Would You Enjoy?</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='6' y='3' width='36' height='42' rx='5' fill='%23B10B2D'/%3E%3Cpath d='M14 3v42M21 15h13M21 23h9' stroke='%23ffd677' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="content.js"></script>
+  <script defer src="quiz.js"></script>
+</head>
+<body>
+<header class="mast"><div class="mast-inner"><strong><span class="notebook" aria-hidden="true"></span>Renegade field notes</strong><span>Bakersfield College · Intro to engineering</span></div></header>
+<main>
+  <section id="welcome">
+    <div class="cover">
+      <div class="cover-copy"><h1 tabindex="-1">Which engineering field would <em>you enjoy?</em></h1>
+      <p class="lead">Six questions. No calculator. Pick the job you’d want to try.</p>
+      <button class="primary" id="start">Start quiz</button></div>
+      <figure class="drawing hero-art"><img src="art/workbench.svg" alt="A red balloon marked “Go ’Gades!” powers a black race car with a crooked front wheel."><figcaption>It was supposed to go straight.</figcaption></figure>
+    </div>
+    <div class="how"><h2>Inside the quiz</h2><ol>
+      <li><strong>Pick your job</strong><p>Six projects. A different way to pitch in on each one.</p></li>
+      <li><strong>Find your field</strong><p>See which engineering field your choices point to.</p></li>
+      <li><strong>Try a challenge</strong><p>Make a prediction and see what happens.</p></li>
+    </ol></div>
+    <section class="classroom-share" aria-labelledby="share-title">
+      <h2 id="share-title">Play on your phone</h2>
+      <p>Scan to open the live quiz. Internet required.</p>
+      <a href="https://engineering-field-notes-quiz.avaloserick43.chatgpt.site/">
+        <img src="classroom-qr.png" alt="Scan this QR code or click it to open the live engineering quiz." width="1600" height="1500">
+      </a>
+    </section>
+  </section>
+  <section id="quiz" class="inner-page" hidden>
+    <div class="progress-row"><span id="counter"></span><progress id="progress" max="6" value="1" aria-label="Current question"></progress></div>
+    <div id="scenario"><div><h1 id="question-title" tabindex="-1"></h1><p id="scene"></p></div>
+    <figure id="race-art" class="drawing" hidden><img src="art/workbench.svg" alt="A balloon-powered race car with a crooked wheel."><figcaption>It was supposed to go straight.</figcaption></figure></div>
+    <form id="question-form"><fieldset><legend id="prompt"></legend><div id="answers"></div></fieldset>
+    <div class="nav"><button type="button" class="secondary" id="back">Back</button><button class="primary" id="next" disabled>Next</button></div></form>
+  </section>
+  <section id="results" class="inner-page" hidden>
+    <p class="kicker">Your field notes</p><h1 id="match-title" tabindex="-1"></h1><p id="match-intro"></p>
+    <figure id="imposter-art" hidden>
+      <img id="suspect" src="art/undercover-knight.svg" width="260" height="200" alt="An undercover knight hiding a clipboard.">
+      <figcaption id="sticker-credit" hidden><a href="https://giphy.com/stickers/among-us-imposter-crewmate-rbRVbFf4hbiJx3CIjV">Sticker by Digital Design with Ali on GIPHY</a></figcaption>
+    </figure>
+    <div id="field-picker" aria-label="Explore a tied field" role="group"></div>
+    <article id="discovery" hidden><h2 id="field-title" tabindex="-1"></h2><p id="callback"></p>
+      <div class="discovery-grid"><div>
+        <dl class="career"><dt>Average U.S. yearly pay</dt><dd id="pay"></dd>
+        <dt>Typical path after high school</dt><dd id="school"></dd></dl>
+        <h3 class="project-heading">Three projects to try</h3><ul id="projects"></ul>
+      </div>
+      <figure class="drawing"><img id="field-art" alt=""></figure></div>
+      <details id="challenge"><summary>Get this one right and you might’ve found your field. <span>Optional</span></summary>
+        <p id="fact"></p><form id="challenge-form"><fieldset><legend id="challenge-title"></legend><div id="predictions"></div></fieldset>
+        <button id="reveal" class="primary" disabled>Reveal the answer</button></form>
+        <p id="explanation" role="status" hidden></p>
+      </details>
+    </article>
+    <button class="secondary" id="retake">Retake quiz</button>
+  </section>
+  <noscript>Enable JavaScript in your browser to play the quiz.</noscript>
+</main>
+</body>
+</html>
