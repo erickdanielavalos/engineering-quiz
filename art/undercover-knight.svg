@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200">
+<title>Undercover knight with a psychology clipboard</title>
+<g stroke="#27232a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="131" cy="184" rx="77" ry="5" fill="#ded8c7" stroke="none"/>
+<g transform="rotate(13 188 125)"><rect x="165" y="88" width="61" height="80" rx="4" fill="#cda26f"/><path d="M170 96h50v65h-50z" fill="#fff9db"/><rect x="181" y="84" width="27" height="11" rx="3" fill="#8e9799"/><path d="m176 118 4 3 7-9m5 7h18m-34 15 4 3 7-9m5 7h18" fill="none"/></g>
+<path d="m100 136-12 35-15 8q-5 8 23 4l24-37m15-8 14 33 17 7q9 9-20 6l-29-37" fill="#777d83"/>
+<path d="M94 92q23-12 49 0l13 47-37 19-34-18z" fill="#b10b2d"/><path d="m100 104 39 30m-48-22-17 19 12 5 20-15m39-16 23 17 10-10" fill="none" stroke-width="10"/>
+<path d="M121 49q-1-27 33-29 16-1 30-13-3 24-29 30-19 3-23 16" fill="#b10b2d"/>
+<path d="M81 69q4-31 36-30 37 0 39 39l-17 24-24 7-29-15z" fill="#b4b9ba"/>
+<path d="m78 71 64-11 7 16-60 19-15-10z" fill="#777e83"/><path d="m94 75 3 9m8-12 3 9m8-12 3 9" fill="none"/>
+</g></svg>
